@@ -21,16 +21,9 @@ Slikanje mjesta skrutacije i slično
 Mogućnost prijavljivanja tiskarskih grešaka
 Mogućnost donacija
 
-Projekt “Otvorena Biblija” zasniva se na licenciji otvorenog koda (opensource), što je najbolja zaštita od bilo kakvog komercialnog preuzimanja ili blokiranja aplikacije te svrsta aplikaciju u područje Javnog dobra.
+## Projekt “Otvorena Biblija” zasniva se na licenciji otvorenog koda (opensource), što je najbolja zaštita od bilo kakvog komercialnog preuzimanja ili blokiranja aplikacije te svrsta aplikaciju u područje Javnog dobra.
 
-"Otvorena Biblija" je programski otvorena platforma za nadgradnju sa sličnim projektima (elektronski časoslov, papinske enciklike, knjige učiteljstva crkve, itd.)
-
-Projekt "Otvorena Biblija" ima za cilj samoodrživi neprofitni razvoj:
- "Otvorena Biblija" je neprofitna organizacija, koja brine za razvoj, administraciju i marketing projekta.
- "Otvorena Biblija" se zasniva na kombinaciji plačenog i volonterskog rada, potpomognuta osnivačem projekta Zakladom Rehobot. Na taj način može isporučiti pouzdane rezultate a u isto vrijeme biti obogačena radom kreativnih volontera.
-Zaklada Rehobot je glavni pokrovitelj i sponzor projekta.
-Preko aplikacija u projektu "Otvorena Biblija" skuplja se fond donacija.
-Zaklada Rehobot, koja brine za održavanje projekta “Otvorena Biblija”, preuzima odgovornost za raspodjelu donacija prikupljenih preko projekta.
+## "Otvorena Biblija" je programski otvorena platforma za nadgradnju sa sličnim projektima (elektronski časoslov, papinske enciklike, knjige učiteljstva crkve, itd.)
 
 ## 2. Vremenska linija razvoja projekta
 
