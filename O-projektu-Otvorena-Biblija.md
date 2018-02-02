@@ -21,9 +21,9 @@ Slikanje mjesta skrutacije i slično
 Mogućnost prijavljivanja tiskarskih grešaka
 Mogućnost donacija
 
-## Projekt “Otvorena Biblija” zasniva se na licenciji otvorenog koda (opensource), što je najbolja zaštita od bilo kakvog komercialnog preuzimanja ili blokiranja aplikacije te svrsta aplikaciju u područje Javnog dobra.
+#### Projekt “Otvorena Biblija” zasniva se na licenciji otvorenog koda (opensource), što je najbolja zaštita od bilo kakvog komercialnog preuzimanja ili blokiranja aplikacije te svrsta aplikaciju u područje Javnog dobra.
 
-## "Otvorena Biblija" je programski otvorena platforma za nadgradnju sa sličnim projektima (elektronski časoslov, papinske enciklike, knjige učiteljstva crkve, itd.)
+#### "Otvorena Biblija" je programski otvorena platforma za nadgradnju sa sličnim projektima (elektronski časoslov, papinske enciklike, knjige učiteljstva crkve, itd.)
 
 ## 2. Vremenska linija razvoja projekta
 
