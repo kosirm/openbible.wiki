@@ -40,7 +40,7 @@ The development team is upgraded to the marketing and specialist communication. 
 The development team prepares production (1.0), the application is available to final users as a beta product. A customer support team and maintenance staff are hired. Both teams need to be well acquainted with the application and associated with the development team. Work continues to add new languages, whilst marketing and communication also expands to include a larger number of languages, dioceses and publishing houses. Phase 3 lasts one year.
  
 ### Phase 4 (1.0 - Production): 
-The development team is reduced or redirected to the development other applications, application work is downloaded by the maintenance team and support for users. The application is available to users in many languages. Donations are collected and the project is officially launched. Phase 4 does not have a fixed duration.
+The development team is reduced or redirected to development of other applications, application work is forwarded to maintenance team and support for users. The application is available to users in many languages. Donations are collected and the project is officially launched. Phase 4 does not have a fixed duration.
  
 The following phases of Production (2.0, 3.0, etc) follow as a logical continuation of a successful project that is self-sustainable and financially viable. Through project work up to production (1.0), different ideas and suggestions for upgrades are classified according to priorities and are deployed in the following iterations of the project.
  
