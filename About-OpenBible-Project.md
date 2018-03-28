@@ -30,13 +30,13 @@ The "Open Bible" project aims to create a free application for computers and sma
 ### Phase 0 (Idea): 
 The founder Milan Košir starts working as the project manager. He recruits suitable developers to work on the progress and maintenance of the project. Phase 0 runs for a period of 6 months.
  
-### Phase 1 (incubation): 
+### Phase 1 (Incubation): 
 A team of 3-4 programmers develops a demo application that includes all features of the production applications in 1-2 languages. Because the project is based on the open code, the first volunteers also participate in development. Phase 1 runs one year.
  
-### Phase 2 (alpha): 
+### Phase 2 (Alpha): 
 The development team is upgraded to the marketing and specialist communication. By contacting dioceses, publishing houses and translators, the project starts with the alpha production phase. Sponsors are sought, donors, diocesans, and ecclesiastical organizations, amongst others. They begin to add new languages. Phase 2 lasts one year.
  
-### Phase 3 (beta): 
+### Phase 3 (Beta): 
 The development team prepares production (1.0), the application is available to final users as a beta product. A customer support team and maintenance staff are hired. Both teams need to be well acquainted with the application and associated with the development team. Work continues to add new languages, whilst marketing and communication also expands to include a larger number of languages, dioceses and publishing houses. Phase 3 lasts one year.
  
 ### Phase 4 (1.0 - Production): 
